@@ -6,4 +6,3 @@ class Solution(object):
             total+=1
             i+=1
         return total
-            
