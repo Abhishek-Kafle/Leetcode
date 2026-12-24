@@ -1,8 +1,6 @@
 class Solution(object):
     def runningSum(self, nums):
-        for i in range(len(nums)):
-            while i-1>=0:
-                nums[i] = nums[i] + nums[i-1]
-                break
+        for i in range(1,len(nums)):
+            nums[i] = nums[i] + nums[i-1]
         return nums
         
