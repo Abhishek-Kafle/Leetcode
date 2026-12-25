@@ -14,7 +14,7 @@ class Solution(object):
         for i in t:
             if i in d:
                 d[i] -= 1
-            elif i not in d:
+            else:
                 return False
         for i in d:
             if d[i] != 0:
