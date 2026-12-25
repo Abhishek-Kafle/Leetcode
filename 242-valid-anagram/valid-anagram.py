@@ -1,5 +1,6 @@
-class Solution:
-    def isAnagram(self, s: str, t: str) -> bool:
+class Solution(object):
+    def isAnagram(self, s, t):
+        
         if len(s) != len(t):
             print(False)
 
@@ -19,3 +20,4 @@ class Solution:
             if d[i] != 0:
                 return False
         return True
+            
