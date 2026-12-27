@@ -7,6 +7,6 @@ class Solution(object):
             for j in range(len(nums)):
                 if nums[i] > nums[j]:
                     temp += 1
-                tot_nums[i] = temp
+            tot_nums[i] = temp
         return(tot_nums)
         
