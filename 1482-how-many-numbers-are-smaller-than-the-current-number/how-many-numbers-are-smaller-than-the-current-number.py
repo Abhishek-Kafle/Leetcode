@@ -1,12 +1,20 @@
 class Solution(object):
     def smallerNumbersThanCurrent(self, nums):
-        tot_nums = []
-        for i in range(len(nums)):
-            tot_nums.append(0)
+        d = {}
+        for i in sorted(nums):
+            if i in d:
+                d[i] += 1
+            else:
+                d[i] = 1
+        
+        for j in range(len(nums)):
             temp = 0
-            for j in range(len(nums)):
-                if nums[i] > nums[j]:
-                    temp += 1
-            tot_nums[i] = temp
-        return(tot_nums)
+            for i in d:
+                if nums[j] > i:
+                    temp += d[i]
+            nums[j] = temp
+
+        return(nums)
+                     
+            
         
