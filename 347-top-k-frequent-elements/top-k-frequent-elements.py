@@ -7,9 +7,7 @@ class Solution(object):
             else:
                 count[i] = 1
         
-        top_k = dict(sorted(count.items(), key=lambda item: item[1], reverse=True)[:k])
-        nums = []
-        for i in top_k:
-            nums.append(i)
+        nums = list(dict(sorted(count.items(), key=lambda item: item[1], reverse=True)[:k]))
+        
         return nums
         
