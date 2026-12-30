@@ -1,12 +1,15 @@
 class Solution(object):
     def kthDistinct(self, arr, k):
-        while k>0:
-            for i in range(len(arr)):
-                temp = arr.pop(i)
-                if temp not in arr:
-                    if k == 1:
-                        return(temp)
-                    k-=1
-                arr.insert(i,temp)
-            break
-        return ""
+        d = {}
+        for i in arr:
+            if i in d:
+                d[i] += 1
+            else:
+                d[i] = 1
+        for x in arr:
+            if d[x] == 1:
+                k -= 1
+                if k == 0:
+                    return x
+        return""
+            
